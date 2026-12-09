@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Um cantinho com ideias simples de autocuidado, bem-estar e rotina.">
+  <title>Mundo do Autocuidado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo" id="inicio">
+    <a class="marca" href="#inicio" aria-label="Mundo do Autocuidado - início">
+      <span class="marca-icone">✿</span>
+      <span>Mundo do <strong>Autocuidado</strong></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="menu" id="menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#cuidados">Cuidados</a>
+      <a href="#rotina">Minha rotina</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <span class="etiqueta">UM TEMPO PARA VOCÊ</span>
+        <h1>Pequenos cuidados,<br><em>grandes momentos.</em></h1>
+        <p>Autocuidado é prestar atenção ao que faz bem para o corpo e para a mente. Encontre ideias simples para incluir mais bem-estar no seu dia.</p>
+        <a class="botao" href="#cuidados">Explore as dicas <span>→</span></a>
+      </div>
+      <div class="hero-imagem">
+        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85" alt="Produtos de cuidados pessoais organizados sobre uma mesa">
+        <div class="selo">Cuide de você<br>com carinho ✿</div>
+      </div>
+    </section>
+
+    <section class="sobre secao" id="sobre">
+      <div class="sobre-simbolo">♡</div>
+      <div>
+        <span class="etiqueta">BEM-VINDA(O) AO SEU CANTINHO</span>
+        <h2>O autocuidado não precisa ser complicado.</h2>
+        <p>Às vezes, ele começa com uma pausa, uma boa noite de sono, um copo de água ou alguns minutos fazendo algo de que você gosta. Não existe uma rotina perfeita: o importante é encontrar hábitos possíveis e saudáveis para você.</p>
+      </div>
+    </section>
+
+    <section class="secao cuidados" id="cuidados">
+      <div class="cabecalho-secao">
+        <span class="etiqueta">IDEIAS PARA O DIA A DIA</span>
+        <h2>Inspire-se e cuide de você</h2>
+        <p>Escolha uma área e descubra sugestões simples.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=800&q=85" alt="Produtos para cuidados com a pele">
+          <div class="card-conteudo">
+            <span class="numero">01 · PELE</span>
+            <h3>Cuidados com a pele</h3>
+            <p>Uma rotina básica pode incluir limpeza suave, hidratação e proteção solar durante o dia. Adapte os produtos às necessidades da sua pele.</p>
+            <button class="curtir" data-like="pele" aria-pressed="false">♡ <span>Gostei</span> <b>0</b></button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=800&q=85" alt="Pente e acessórios para cabelo">
+          <div class="card-conteudo">
+            <span class="numero">02 · CABELOS</span>
+            <h3>Carinho com os cabelos</h3>
+            <p>Use produtos adequados ao seu tipo de cabelo, desembarace com cuidado e evite calor excessivo. Cada cabelo tem suas próprias características.</p>
+            <button class="curtir" data-like="cabelos" aria-pressed="false">♡ <span>Gostei</span> <b>0</b></button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=85" alt="Pessoa descansando em um momento tranquilo">
+          <div class="card-conteudo">
+            <span class="numero">03 · BEM-ESTAR</span>
+            <h3>Pausa para respirar</h3>
+            <p>Faça pequenas pausas, movimente o corpo de um jeito agradável, converse com pessoas queridas e reserve tempo para descansar.</p>
+            <button class="curtir" data-like="bemestar" aria-pressed="false">♡ <span>Gostei</span> <b>0</b></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="rotina secao" id="rotina">
+      <div class="rotina-texto">
+        <span class="etiqueta">UM PASSO DE CADA VEZ</span>
+        <h2>Minha lista de autocuidado</h2>
+        <p>Marque as atividades que você conseguiu fazer hoje. Não é uma competição: a lista é só um lembrete gentil.</p>
+        <div class="progresso"><div id="barra-progresso"></div></div>
+        <p class="progresso-texto" id="progresso-texto">0 de 5 atividades concluídas</p>
+      </div>
+      <div class="lista" id="lista">
+        <label><input type="checkbox"> Beber água ao longo do dia</label>
+        <label><input type="checkbox"> Fazer uma pausa para descansar</label>
+        <label><input type="checkbox"> Ter um momento longe das telas</label>
+        <label><input type="checkbox"> Fazer algo de que gosto</label>
+        <label><input type="checkbox"> Preparar-se para uma boa noite de sono</label>
+      </div>
+    </section>
+
+    <section class="frase">
+      <span>“</span>
+      <p>Você merece cuidado, respeito e gentileza — inclusive de si mesma(o).</p>
+      <small>UM LEMBRETE PARA TODOS OS DIAS</small>
+    </section>
+
+    <section class="contato secao" id="contato">
+      <div>
+        <span class="etiqueta">VAMOS CONVERSAR?</span>
+        <h2>Compartilhe sua ideia de autocuidado</h2>
+        <p>Escreva uma sugestão simples que ajuda você a ter um dia mais leve.</p>
+      </div>
+      <form id="form-ideia">
+        <label for="ideia">Sua ideia</label>
+        <textarea id="ideia" rows="3" placeholder="Ex.: ouvir minha música favorita..." required></textarea>
+        <button class="botao" type="submit">Enviar ideia <span>→</span></button>
+        <p class="mensagem" id="mensagem" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="marca" href="#inicio"><span class="marca-icone">✿</span> Mundo do <strong>Autocuidado</strong></a>
+    <p>Feito com carinho • 2026</p>
+    <a href="#inicio" class="voltar">Voltar ao topo ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
